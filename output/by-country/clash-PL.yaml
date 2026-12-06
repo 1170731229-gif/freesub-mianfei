@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
   server: 144.31.171.12
   port: 443
   udp: true
@@ -17,33 +24,14 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 89.40.1.66
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  tls: true
-  reality-opts:
-    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-    short-id: 5a315c38f545398e
-  servername: 4f008dg.pl9.nodegate.club
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c93d46252fef
 - name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 3c9afat.pl4.nodegate.club
+  server: 151.115.101.137
   port: 443
   udp: true
-  type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  tls: true
-  reality-opts:
-    public-key: yZq38R9ZNPnB6UVZtz6VxfMqJtRtQuuN7BbvSIN5CVY
-    short-id: e8744db3979e7814
-  servername: 3c9afat.pl4.nodegate.club
-  client-fingerprint: firefox
+  type: trojan
+  password: 2t19P7BWJYGjA-e6JWJre37YC4REvxuS
+  sni: static.24ip.me
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
