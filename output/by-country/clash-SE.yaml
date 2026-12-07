@@ -23,7 +23,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
-  server: 62.93.166.168
+  server: 138.199.55.246
   port: 52014
   udp: true
   type: vless
@@ -36,18 +36,18 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
-  server: 62.93.166.155
-  port: 52014
+  server: 138.124.86.230
+  port: 48115
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 05 - xiaohe
   server: 94.185.83.38
   port: 443
@@ -62,6 +62,19 @@ proxies:
   servername: brointelengence.com
   client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
+  server: 45.86.158.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
+    short-id: 227f99523234d6c5
+  servername: aa4de5t.se-p1.hopnode.icu
+  client-fingerprint: ''
+- name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
   server: 196.196.148.227
   port: 443
   udp: true
@@ -73,18 +86,6 @@ proxies:
     short-id: 5d790b096b251cd7
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
 proxy-groups:
 - name: PROXIES
   type: select
