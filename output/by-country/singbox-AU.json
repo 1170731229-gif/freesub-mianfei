@@ -12,7 +12,7 @@
       "tls": {
         "enabled": true,
         "server_name": "glad-mallard.otter826.click",
-        "insecure": false
+        "insecure": true
       }
     },
     {
@@ -36,7 +36,7 @@
       "tls": {
         "enabled": true,
         "server_name": "inviting-serval.otter826.click",
-        "insecure": false
+        "insecure": true
       }
     },
     {
