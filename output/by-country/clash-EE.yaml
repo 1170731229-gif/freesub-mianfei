@@ -5,16 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: 196.198.111.206
-  port: 8443
+  server: 104.18.139.67
+  port: 2095
   udp: true
   type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select

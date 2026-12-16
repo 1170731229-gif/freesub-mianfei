@@ -18,18 +18,18 @@ proxies:
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 178.130.46.77
+  server: nd2.efv.me
   port: 443
   udp: true
   type: vless
-  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
-  flow: xtls-rprx-vision
+  uuid: 5b8b7a66-9e15-473b-8c67-ac3fa7191808
   tls: true
-  reality-opts:
-    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
-    short-id: a0965d38b04e
-  servername: www.netlify.com
+  servername: nd2.efv.me
+  skip-cert-verify: false
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
 proxy-groups:
 - name: PROXIES
   type: select
