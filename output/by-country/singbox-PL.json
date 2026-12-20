@@ -22,13 +22,16 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 03 - xiaohe",
-      "server": "144.31.171.12",
+      "server": "144.31.171.1",
       "server_port": 443,
-      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
         "enabled": true,
         "server_name": "pl2.omgcloud.ru",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "grpc"
