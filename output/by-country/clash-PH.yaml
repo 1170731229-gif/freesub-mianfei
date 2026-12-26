@@ -36,6 +36,13 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
+  server: 217.119.143.11
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇭 菲律宾 (Philippines) 05 - xiaohe
   server: 217.119.143.10
   port: 1270
   udp: true
@@ -55,6 +62,7 @@ proxy-groups:
   - 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
   - 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
   - 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +72,6 @@ proxy-groups:
   - 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
   - 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
   - 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 05 - xiaohe
 rules:
 - MATCH,PROXIES
