@@ -30,6 +30,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
+  server: 158.173.18.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
   server: 203.57.51.177
   port: 8443
   udp: true
@@ -38,20 +49,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇦🇺 澳大利亚 (Australia) 05 - xiaohe
-  server: www.digitalocean.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
