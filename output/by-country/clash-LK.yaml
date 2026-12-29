@@ -38,7 +38,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe
-  server: 95.134.118.17
+  server: 95.134.118.8
   port: 1270
   udp: true
   type: vmess
@@ -49,8 +49,30 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇰 斯里兰卡 (Sri Lanka) 05 - xiaohe
-  server: 95.134.118.8
+  server: 95.134.118.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 06 - xiaohe
+  server: 95.134.118.17
   port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 07 - xiaohe
+  server: 158.173.246.98
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -69,6 +91,8 @@ proxy-groups:
   - 🇱🇰 斯里兰卡 (Sri Lanka) 03 - xiaohe
   - 🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe
   - 🇱🇰 斯里兰卡 (Sri Lanka) 05 - xiaohe
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 06 - xiaohe
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -79,5 +103,7 @@ proxy-groups:
   - 🇱🇰 斯里兰卡 (Sri Lanka) 03 - xiaohe
   - 🇱🇰 斯里兰卡 (Sri Lanka) 04 - xiaohe
   - 🇱🇰 斯里兰卡 (Sri Lanka) 05 - xiaohe
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 06 - xiaohe
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 07 - xiaohe
 rules:
 - MATCH,PROXIES
