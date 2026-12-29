@@ -35,19 +35,14 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 04 (家宽) - xiaohe
-  server: 157.173.16.220
-  port: 443
+- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
   udp: true
-  type: vless
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  servername: rheinmode.rtxownerez.com
-  client-fingerprint: firefox
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,7 +51,7 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,6 +60,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 04 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
