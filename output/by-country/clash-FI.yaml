@@ -36,7 +36,28 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  server: 144.31.150.19
+  server: 107.149.35.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
+  server: s.vnexjet.ir
+  port: 9443
+  udp: true
+  type: vless
+  uuid: VnexVpn
+  tls: true
+  servername: s.vnexjet.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
+  server: fi-outgress.cdn.msemse.ru
   port: 443
   udp: true
   type: vless
@@ -47,28 +68,7 @@ proxies:
     public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
     short-id: 56cf3d9448b626bf
   servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  server: 107.149.35.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 06 - xiaohe
-  server: s.vnexjet.ir
-  port: 9443
-  udp: true
-  type: vless
-  uuid: VnexVpn
-  tls: true
-  servername: s.vnexjet.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
