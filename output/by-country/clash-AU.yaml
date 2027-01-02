@@ -29,6 +29,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
+  server: 54.79.198.219
+  port: 443
+  udp: true
+  type: vless
+  uuid: aad760a3-568c-4a1a-87c0-d2391d6a98fe
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fm7qI7Drv4UzQBzFatMEeQ2Rtd_a_Ew209x_SC7pfkc
+  servername: www.stengg.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +49,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +58,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
